@@ -1,8 +1,12 @@
 # 🏋️ Workout Timer
 
+🇬🇧 [English](README.md) | 🇸🇰 Slovenčina
+
 Moderný intervalový časovač pre domáce aj posilňovňové tréningy vytvorený pomocou C# a WPF.
 
-🇬🇧 [English](README.md) | 🇸🇰 Slovenčina
+![Version](https://img.shields.io/badge/version-1.0.0-blue)
+![Platform](https://img.shields.io/badge/platform-Windows%2010%20%2F%2011-success)
+![Framework](https://img.shields.io/badge/.NET-8.0-purple)
 
 ---
 
