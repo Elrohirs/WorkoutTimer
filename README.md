@@ -77,14 +77,34 @@ WorkoutTimer_Setup_v1.0.0.exe
 
 ## 📸 Screenshots
 
-<p align="center">
-  <img src="docs/images/main-window.png" width="45%">
-  <img src="docs/images/home-mode.png" width="45%">
-</p>
+### 🏠 Main Window
 
 <p align="center">
-  <img src="docs/images/gym-mode.png" width="45%">
-  <img src="docs/images/splash-screen.png" width="45%">
+  <img src="docs/images/main-window.png" width="700">
+</p>
+
+---
+
+### 🏡 Home Mode
+
+<p align="center">
+  <img src="docs/images/home-mode.png" width="700">
+</p>
+
+---
+
+### 🏋️ Gym Mode
+
+<p align="center">
+  <img src="docs/images/gym-mode.png" width="700">
+</p>
+
+---
+
+### 🚀 Splash Screen
+
+<p align="center">
+  <img src="docs/images/splash-screen.png" width="500">
 </p>
 
 ---
