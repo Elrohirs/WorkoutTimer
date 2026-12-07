@@ -1,5 +1,7 @@
 # 🏋️ Workout Timer
 
+🇬🇧 English | 🇸🇰 [Slovensky](README_SK.md)
+
 Modern interval workout timer for home and gym training built with C# and WPF.
 
 ![Version](https://img.shields.io/badge/version-1.0.0-blue)
