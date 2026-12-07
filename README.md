@@ -79,19 +79,19 @@ WorkoutTimer_Setup_v1.0.0.exe
 
 ### Main Window
 
-(Add screenshot here)
+![Main Window](docs/images/main-window.png)
 
 ### Home Mode
 
-(Add screenshot here)
+![Home Mode](docs/images/home-mode.png)
 
 ### Gym Mode
 
-(Add screenshot here)
+![Gym Mode](docs/images/gym-mode.png)
 
 ### Splash Screen
 
-(Add screenshot here)
+![Splash Screen](docs/images/splash-screen.png)
 
 ---
 
