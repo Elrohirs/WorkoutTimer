@@ -140,3 +140,14 @@ Elrohir
 Copyright © 2026 Elrohir Apps
 
 All rights reserved.
+
+---
+
+## 🚀 Future Plans
+
+- Multi-language support (Slovak / English)
+- Automatic update system
+- Microsoft Store release
+- Additional themes
+- More customization options
+- Enhanced profile management
