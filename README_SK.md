@@ -158,3 +158,14 @@ Elrohir Apps
 Copyright © 2026 Elrohir Apps
 
 Všetky práva vyhradené.
+
+---
+
+## 🚀 Plánované funkcie
+
+- Podpora viacerých jazykov (slovenčina / angličtina)
+- Automatické aktualizácie
+- Vydanie v Microsoft Store
+- Ďalšie vzhľady aplikácie
+- Rozšírené možnosti prispôsobenia
+- Vylepšená správa profilov
