@@ -1,0 +1,69 @@
+name: Bug report / Nahlásenie chyby
+description: Report a problem with the app / Nahlás chybu v aplikácii
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ďakujeme za nahlásenie chyby! / Thanks for reporting a bug!
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Popis problému / Problem description
+      description: Stručne opíš, čo sa stalo / Briefly describe what happened
+      placeholder: Napr. aplikácia po kliknutí na... / E.g. the app crashes after clicking...
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Ako chybu zopakovať / Steps to reproduce
+      placeholder: |
+        1. Otvorím aplikáciu
+        2. Kliknem na...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Očakávané správanie / Expected behavior
+      description: Čo sa malo stať namiesto toho / What should have happened instead
+    validations:
+      required: false
+
+  - type: dropdown
+    id: version
+    attributes:
+      label: Verzia aplikácie / App version
+      option: 
+        - v1.0.0
+        - v1.1.0 (soon / čoskoro )
+    validations:
+      required: true
+
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operačný systém / Operating system
+      options:
+        - Desktop - Windows
+        - Desktop - macOS
+        - Mobil - Android
+        - Mobil - iPhone (iOS)
+        - TV - Android TV
+        - TV - Samsung Tizen
+        - TV - LG webOS
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Screenshoty alebo logy / Screenshots or logs
+      description: Sem môžeš pretiahnuť obrázok alebo vložiť text chyby / Drag and drop an image or paste error text
+    validations:
+      required: false
